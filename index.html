@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>公考高频词语积累</title>
+    <link rel="stylesheet" href="/idioms/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="navbar">
+        <button id="back-btn" class="back-btn" style="display: none;">
+            <
+        </button>
+        <h1>公考高频词语</h1>
+        <div class="progress" id="progress">0/0</div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="container">
+        <!-- 词语详情页 -->
+        <section id="word-detail">
+            <!-- 词语和释义模块 -->
+            <div class="module-card">
+                <h2 class="word" id="word"></h2>
+                <div class="definition" id="definition"></div>
+            </div>
+            
+            <!-- 典型语境模块 -->
+            <div class="module-card context-section" id="context-section">
+                <h3>典型语境</h3>
+                <ul class="context-list" id="context-list"></ul>
+            </div>
+            
+            <!-- 干扰项模块 -->
+            <div class="module-card distractor-section" id="distractor-section">
+                <h3>干扰项</h3>
+                <div class="distractor-list" id="distractor-list"></div>
+            </div>
+            
+            <!-- 命题陷阱模块 -->
+            <div class="module-card trap-section" id="trap-section">
+                <h3>命题陷阱</h3>
+                <ul class="trap-list" id="trap-list"></ul>
+            </div>
+        </section>
+
+        <!-- 真题页 -->
+        <section id="example-page" style="display: none;">
+            <div class="module-card" style="background-color: #ffffff; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);">
+                <h2>真题例句</h2>
+                <ul class="example-list" id="example-list"></ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- 底部按钮区 -->
+    <footer class="button-container">
+        <button id="known-btn" class="btn known-btn">已拿下</button>
+        <button id="unknown-btn" class="btn unknown-btn">仍模糊</button>
+        <button id="next-btn" class="btn next-btn" style="display: none;">下一个</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

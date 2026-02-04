@@ -1,0 +1,299 @@
+/* 全局样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333333;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 导航栏样式 */
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 10px 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: transparent;
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #333333;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.progress {
+    margin-left: auto;
+}
+
+.navbar h1 {
+    display: none;
+}
+
+.progress {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0b7dda;
+    background-color: #e3f2fd;
+    padding: 4px 12px;
+    border-radius: 12px;
+}
+
+.progress .word-count {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/* 主内容区样式 */
+.container {
+    flex: 1;
+    padding: 16px;
+    overflow-y: auto;
+    margin-bottom: 80px; /* 为底部按钮留出空间 */
+}
+
+
+
+/* 模块卡片样式 */
+.module-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 16px;
+}
+
+/* 第一个模块卡片（词语和释义） */
+.module-card:first-child {
+    background-color: transparent;
+    box-shadow: none;
+    padding-left: 4px;
+}
+
+/* 最后一个模块卡片 */
+.module-card:last-child {
+    margin-bottom: 0;
+}
+
+/* 词语详情页样式 */
+.word {
+    font-size: 36px;
+    font-weight: 700;
+    color: #333333;
+    margin-bottom: 16px;
+}
+
+.definition {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+    color: #333333;
+}
+
+/* 各区块标题样式 */
+.context-section h3,
+.distractor-section h3,
+.trap-section h3,
+#example-page h2 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #666666 !important;
+    margin-bottom: 12px;
+
+}
+
+/* 典型语境列表 */
+.context-list {
+    list-style: none;
+}
+
+.context-list li {
+    margin-bottom: 10px;
+    padding-left: 16px;
+    position: relative;
+}
+
+.context-list li:last-child {
+    margin-bottom: 0;
+}
+
+.context-list li:before {
+    content: "•";
+    color: #0b7dda;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* 干扰项列表 */
+.distractor-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.distractor-list span {
+    background-color: #f5f5f5;
+    color: #333333;
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-size: 14px;
+}
+
+/* 命题陷阱列表 */
+.trap-list {
+    list-style: none;
+}
+
+.trap-list li {
+    margin-bottom: 10px;
+    padding-left: 16px;
+    position: relative;
+    color: #333333;
+}
+
+.trap-list li:last-child {
+    margin-bottom: 0;
+}
+
+.trap-list li:before {
+    content: "•";
+    color: #0b7dda;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* 真题页样式 */
+
+.example-list {
+    list-style: none;
+}
+
+.example-list li {
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.example-list li:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.example-list .example-text {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.example-list .example-info {
+    font-size: 12px;
+    color: #999999;
+}
+
+/* 底部按钮区样式 */
+.button-container {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #ffffff;
+    padding: 16px;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    gap: 12px;
+    z-index: 99;
+}
+
+.btn {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.known-btn {
+    background-color: #0b7dda;
+    color: #ffffff;
+}
+
+.known-btn:hover {
+    background-color: #0967b3;
+}
+
+.unknown-btn {
+    background-color: #f44336;
+    color: #ffffff;
+}
+
+.unknown-btn:hover {
+    background-color: #d32f2f;
+}
+
+.next-btn {
+    background-color: #0b7dda;
+    color: #ffffff;
+    width: 100%;
+}
+
+.next-btn:hover {
+    background-color: #0967b3;
+}
+
+/* 响应式设计 */
+@media (max-width: 414px) {
+    /* iPhone 13 Pro 适配 */
+    .navbar {
+        padding: 14px 16px;
+    }
+    
+    .navbar h1 {
+        font-size: 17px;
+    }
+    
+    .container {
+        padding: 14px;
+    }
+    
+    .card {
+        padding: 18px;
+    }
+    
+    .word {
+        font-size: 32px;
+    }
+    
+    .button-container {
+        padding: 14px 16px;
+    }
+    
+    .btn {
+        padding: 13px;
+        font-size: 15px;
+    }
+}
+
+/* 隐藏空区块 */
+.hidden {
+    display: none !important;
+}
