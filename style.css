@@ -187,7 +187,17 @@ body {
 .example-list li {
     margin-bottom: 20px;
     padding-bottom: 16px;
+    padding-left: 16px;
+    position: relative;
     border-bottom: 1px solid #e0e0e0;
+}
+
+.example-list li:before {
+    content: "•";
+    color: #0b7dda;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
 }
 
 .example-list li:last-child {
